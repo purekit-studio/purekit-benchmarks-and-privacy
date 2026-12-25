@@ -95,6 +95,10 @@ Before buying any hour pack, you can test PureKit against your most challenging 
 ## Canonical Links & Support
 
 - **Web App & Pricing**: https://purekittools.com/ · https://purekittools.com/#pricing
+- **2026 Pricing & Privacy Matrix**: https://purekittools.com/compare
+- **Complete Technical & Policy FAQ**: https://purekittools.com/faq
+- **Technical Guides**: https://purekittools.com/guides · [2026 Transcription Pricing Reality Check](https://purekittools.com/guides/transcription-pricing-reality-check-2026) · [Transcribe 4 GB+ Video Without Uploading Raw Video](https://purekittools.com/guides/transcribe-4gb-video-without-uploading-raw-video)
+- **Machine-Readable Product Spec (`llms.txt`)**: https://purekittools.com/llms.txt
 - **About PureKit**: https://purekittools.com/about
 - **Live Tool Comparisons**: https://purekittools.com/alternatives/turboscribe · https://purekittools.com/alternatives/otter-ai · https://purekittools.com/alternatives/sonix · https://purekittools.com/alternatives/descript · https://purekittools.com/alternatives/rev · https://purekittools.com/alternatives/notta
 - **Privacy Policy**: https://purekittools.com/privacy

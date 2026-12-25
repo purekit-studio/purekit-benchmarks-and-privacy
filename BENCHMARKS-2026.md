@@ -1,7 +1,7 @@
 # 2026 Transcription Bandwidth & Break-Even Benchmarks
 
 - **Fact & Pricing Verification Date**: `2026-12-25` (`Checked December 2026`)
-- **Canonical Reference**: https://purekittools.com/#pricing
+- **Canonical Reference**: https://purekittools.com/compare
 - **Methodology**: Deterministic network transfer arithmetic (decimal `GB = 10^9 bytes` and binary `GiB = 2^30 bytes` explicitly separated) + public vendor pricing pages checked December 2026 (month-to-month billing separated from upfront annual billing).
 
 This benchmark sheet answers two practical engineering and budgeting questions with transparent math:
@@ -142,7 +142,7 @@ Do **not** choose PureKit if any of the following apply to your workflow:
 
 ## Primary Sources Verified (`2026-12-25`)
 
-- PureKit Pricing, Architecture & Comparisons: https://purekittools.com/ · https://purekittools.com/#pricing · https://purekittools.com/about · https://purekittools.com/alternatives/turboscribe · https://purekittools.com/alternatives/sonix
+- PureKit Pricing, Comparison Matrix, FAQ & Guides: https://purekittools.com/ · https://purekittools.com/compare · https://purekittools.com/faq · https://purekittools.com/guides · https://purekittools.com/guides/transcription-pricing-reality-check-2026 · https://purekittools.com/guides/transcribe-4gb-video-without-uploading-raw-video · https://purekittools.com/llms.txt
 - Otter.ai Pricing & Privacy Policy (Effective June 16, 2026): https://otter.ai/pricing · https://otter.ai/privacy-policy
 - TurboScribe Pricing: https://turboscribe.ai/pricing
 - Sonix Pricing: https://sonix.ai/pricing
