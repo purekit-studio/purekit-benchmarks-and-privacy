@@ -10,6 +10,8 @@ This repository exists for one reason: **privacy and performance claims in trans
 
 > **Repository Scope**: This repository contains MIT-licensed public documentation, benchmarks, and audit procedures for PureKit (`https://purekittools.com/`). The production web application itself is commercial closed-source software operated by PureKit Studio.
 
+![How PureKit Zero-Video-Upload Works: 3-step pipeline showing local browser ISO BMFF audio extraction with 0 bytes of raw video uploaded, fast US or EU chunked transcription of ~60 MB extracted audio across 24 five-minute chunks with zero AI model training, and clean TXT, SRT, and DOCX export with instant manual delete or 48-hour automatic purge](./assets/purekit-zero-upload-architecture.svg)
+
 ---
 
 ## Repository Contents
@@ -20,6 +22,7 @@ This repository exists for one reason: **privacy and performance claims in trans
 | **[`BENCHMARKS-2026.md`](./BENCHMARKS-2026.md)** | Reproducible upload-volume & broadband time math (4 GB video vs. extracted audio) + 2026 break-even cost tables across **PureKit, Otter.ai, TurboScribe, Sonix, Descript, Rev, Notta, and Local Whisper**—including explicit rules on when **not** to buy PureKit. | Podcasters, journalists, researchers, budget reviewers |
 | **[`VERIFY-ZERO-VIDEO-UPLOAD.md`](./VERIFY-ZERO-VIDEO-UPLOAD.md)** | Step-by-step hands-on guide to inspecting Chrome, Edge, Firefox, and Safari DevTools (`Network` + `Application`/`Storage` tabs) to verify **0 bytes of raw video uploaded** on supported containers and **0 third-party ad/tracking cookies**. | Security-minded engineers, journalists, skeptics |
 | **[`PRIVACY-AND-DATA-LIFECYCLE.md`](./PRIVACY-AND-DATA-LIFECYCLE.md)** | Complete data lifecycle spec: `US (Virginia)` vs. `EU (European Union)` temporary storage, 48-hour automatic purge + instant manual delete, zero-training boundaries, named sub-processors, GDPR/CCPA/UK DUAA 2025 rights, and explicit non-HIPAA/non-SOC 2 limits. | Investigative journalists, academic researchers, editors |
+| **[`assets/`](./assets/)** | Vector SVG diagrams illustrating PureKit's 3-step zero-video-upload pipeline and one-time hour pack vs. monthly subscription cost comparison. | Documentation readers, reviewers, visual citations |
 | **[`LICENSE`](./LICENSE)** | Standard MIT License (`Copyright (c) 2026 PureKit Studio`) covering all documentation and benchmark materials in this repository. | Open-source readers & citation tools |
 
 ---
@@ -69,6 +72,10 @@ No single tool is right for every user. Here is how PureKit fits alongside local
 | **Best Fit** | Technical users with Apple Silicon/GPU, air-gapped IRB work, or `$0` budget | Occasional & burst creators (`< 25–30 hr/mo`), 4 GB+ video editors, zero-subscription buyers on any laptop | Heavy daily transcription (`30+ hr/mo` → TurboScribe Annual), live call bots (Otter/Notta), text-based video editing (Descript), or certified human review (Rev Human) |
 
 *\*PureKit packs are valid for 3 full years subject to mandatory local consumer law where applicable.*
+
+![PureKit One-Time Prepaid Hour Packs (Starter $9.99 / 20 hrs, Creator $24.99 / 60 hrs Most Popular, Studio $49.99 / 150 hrs) compared against typical $15/mo ($180/yr) and $25/mo ($300/yr) monthly transcription subscriptions for episodic 24–60 hr/year workloads, saving 86%–92% with 3-year validity or longer where required by local law](./assets/purekit-payg-vs-subscription.svg)
+
+*See [`BENCHMARKS-2026.md`](./BENCHMARKS-2026.md) for the complete 8-tool 2026 pricing matrix, deterministic break-even math, and exact volume thresholds (`25–30+ hr/mo`) where a flat-rate annual plan or local Whisper beats PureKit.*
 
 ---
 
