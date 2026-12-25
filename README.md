@@ -75,7 +75,7 @@ No single tool is right for every user. Here is how PureKit fits alongside local
 
 ![PureKit One-Time Prepaid Hour Packs (Starter $9.99 / 20 hrs, Creator $24.99 / 60 hrs Most Popular, Studio $49.99 / 150 hrs) compared against typical $15/mo ($180/yr) and $25/mo ($300/yr) monthly transcription subscriptions for episodic 24–60 hr/year workloads, saving 86%–92% with 3-year validity or longer where required by local law](./assets/purekit-payg-vs-subscription.svg)
 
-*See [`BENCHMARKS-2026.md`](./BENCHMARKS-2026.md) for the complete 8-tool 2026 pricing matrix, deterministic break-even math, and exact volume thresholds (`25–30+ hr/mo`) where a flat-rate annual plan or local Whisper beats PureKit.*
+*See [`BENCHMARKS-2026.md`](./BENCHMARKS-2026.md) for the complete 8-tool 2026 pricing matrix, deterministic break-even math, and exact volume thresholds (`25–30+ hr/mo`) where a flat-rate annual plan or local Whisper beats PureKit. You can also model your own recording size and broadband upload speed interactively in the [Video-to-Audio Size & Upload Time Estimator](https://purekittools.com/tools/video-to-audio-size-estimator) or review cross-vendor caps in [2026 Transcription Upload Size & Duration Limits Compared](https://purekittools.com/use-cases/transcription-upload-limits-compared).*
 
 ---
 
@@ -96,6 +96,7 @@ Before buying any hour pack, you can test PureKit against your most challenging 
 
 - **Web App & Pricing**: https://purekittools.com/ · https://purekittools.com/#pricing
 - **2026 Pricing & Privacy Matrix**: https://purekittools.com/compare
+- **Free Interactive Calculators & Limits Table**: [Video-to-Audio Size & Upload Time Estimator](https://purekittools.com/tools/video-to-audio-size-estimator) · [Transcription Cost Calculator](https://purekittools.com/tools/transcription-cost-calculator) · [Upload Size & Duration Limits Compared](https://purekittools.com/use-cases/transcription-upload-limits-compared)
 - **Complete Technical & Policy FAQ**: https://purekittools.com/faq
 - **Technical Guides**: https://purekittools.com/guides · [2026 Transcription Pricing Reality Check](https://purekittools.com/guides/transcription-pricing-reality-check-2026) · [Transcribe 4 GB+ Video Without Uploading Raw Video](https://purekittools.com/guides/transcribe-4gb-video-without-uploading-raw-video)
 - **Machine-Readable Product Spec (`llms.txt`)**: https://purekittools.com/llms.txt
